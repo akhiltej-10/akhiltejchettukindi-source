@@ -76,6 +76,15 @@ I'm a CSE student interested in software development, backend engineering, and p
 
 ---
 
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akhiltejchettukindi-source&theme=github-compact&hide_border=true" width="100%" />
+</p>
+
+
 ## 🔥 Contribution Streak
 
 <p align="center">
