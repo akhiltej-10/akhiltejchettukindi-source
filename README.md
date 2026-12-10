@@ -1,38 +1,39 @@
-##  I'm Akhil Tej 👋
+
+# Hi, I'm Akhil Tej 👋
 
 ### Computer Science Engineering Student | Aspiring Software Developer
 
 I'm a CSE student interested in software development, backend engineering, and problem-solving.
 
-- 🌱 Currently learning Python 
+- 🌱 Currently learning Python
 - 💻 Exploring backend development and REST APIs
 - 🧠 Practising Data Structures and Algorithms
 - 🚀 Building projects to improve my development skills
 - 🎯 Working towards becoming a skilled software engineer
 
-### Tech Stack
+---
+
+## 🛠️ Tech Stack
 
 - **Languages:** Python, Java, C
 - **Web:** HTML, CSS
-- **Backend:** Learning REST APIs and backend development
+- **Backend:** REST APIs and backend development
 - **Tools:** Git, GitHub, VS Code
 
-### Current Focus
+---
+
+## 🎯 Current Focus
 
 - Strengthening programming fundamentals
 - Learning backend development
 - Improving problem-solving skills
 - Building practical projects
 
-### Connect With Me
-
-- GitHub: https://github.com/akhiltejchettukindi-source
-
 ---
 
-*Learning, building, and improving one project at a time.*👋
--->
+## 📫 Connect With Me
 
+- GitHub: [akhiltejchettukindi-source](https://github.com/akhiltejchettukindi-source)
 
 ---
 
@@ -43,10 +44,14 @@ I'm a CSE student interested in software development, backend engineering, and p
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akhiltejchettukindi-source&layout=compact&hide_border=true" width="48%" />
 </p>
 
+---
+
 ## 🔥 Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=akhiltejchettukindi-source&theme=default&hide_border=true" width="70%" />
 </p>
 
+---
 
+*Learning, building, and improving one project at a time.* 🚀
