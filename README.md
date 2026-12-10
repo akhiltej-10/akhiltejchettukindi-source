@@ -32,6 +32,26 @@ I'm a CSE student interested in software development, backend engineering, and p
 
 ---
 
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| 🌾 Wheat Leaf Disease Detection | Detects wheat leaf diseases using image classification | Python, TensorFlow |
+| 🚗 Vehicle Parking Management | A system for managing vehicle parking | To be updated |
+| 💻 Portfolio | Personal developer portfolio | HTML, CSS |
+
+---
+
+## 📌 Currently Working On
+
+- Improving Python programming
+- Learning backend development and REST APIs
+- Practising DSA
+- Building practical projects
+
+
 ## 🎯 Current Focus
 
 - Strengthening programming fundamentals
