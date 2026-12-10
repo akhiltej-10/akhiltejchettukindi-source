@@ -1,16 +1,34 @@
-## Hi there 👋
+##  I'm Akhil Tej 👋
 
-<!--
-**akhiltejchettukindi-source/akhiltejchettukindi-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a CSE student interested in software development, backend engineering, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🌱 Currently learning Python 
+- 💻 Exploring backend development and REST APIs
+- 🧠 Practising Data Structures and Algorithms
+- 🚀 Building projects to improve my development skills
+- 🎯 Working towards becoming a skilled software engineer
+
+### Tech Stack
+
+- **Languages:** Python, Java, C
+- **Web:** HTML, CSS
+- **Backend:** Learning REST APIs and backend development
+- **Tools:** Git, GitHub, VS Code
+
+### Current Focus
+
+- Strengthening programming fundamentals
+- Learning backend development
+- Improving problem-solving skills
+- Building practical projects
+
+### Connect With Me
+
+- GitHub: https://github.com/akhiltejchettukindi-source
+
+---
+
+*Learning, building, and improving one project at a time.*👋
 -->
