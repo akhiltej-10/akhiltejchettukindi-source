@@ -32,3 +32,21 @@ I'm a CSE student interested in software development, backend engineering, and p
 
 *Learning, building, and improving one project at a time.*👋
 -->
+
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=akhiltejchettukindi-source&show_icons=true&theme=default&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akhiltejchettukindi-source&layout=compact&hide_border=true" width="48%" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=akhiltejchettukindi-source&theme=default&hide_border=true" width="70%" />
+</p>
+
+
